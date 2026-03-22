@@ -11,7 +11,7 @@ CORS(app)
 # =========================
 # LOAD MODEL
 # =========================
-model = joblib.load("best_phishing_model.pkl")
+model = joblib.load("best_phishing_model1.pkl")
 
 # =========================
 # LOAD DATASET FOR FEATURE ORDER
